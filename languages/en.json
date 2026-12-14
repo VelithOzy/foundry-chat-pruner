@@ -1,0 +1,21 @@
+{
+  "velith-chat-pruner": {
+    "settings": {
+      "limit": {
+        "name": "Messages to keep",
+        "hint": "The chat log is cut back to this many messages. Older messages are deleted for everyone."
+      },
+      "batch": {
+        "name": "Prune in batches of",
+        "hint": "Let this many extra messages pile up, then delete them in one go. Fewer, larger deletes are much cheaper than one delete per message. 0 deletes as soon as the log goes over the limit."
+      },
+      "lightweight": {
+        "name": "Lightweight chat rendering (experimental)",
+        "hint": "Only on this computer: the browser skips drawing chat messages that are off-screen, which makes every screen update cheaper. Turn it off if chat cards look cut off or scrolling jumps."
+      }
+    },
+    "warnings": {
+      "oldModule": "Chat Pruner: Depruner is also active. Disable Depruner, or both modules will delete messages at the same time."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "velith-chat-pruner": {
+    "settings": {
+      "limit": {
+        "name": "Mensagens mantidas",
+        "hint": "O chat é reduzido para este número de mensagens. As mais antigas são apagadas para todos."
+      },
+      "batch": {
+        "name": "Apagar em lotes de",
+        "hint": "Deixa acumular este número de mensagens extras e apaga todas de uma vez. Poucas exclusões grandes custam bem menos que uma por mensagem. 0 apaga assim que passar do limite."
+      },
+      "lightweight": {
+        "name": "Chat leve (experimental)",
+        "hint": "Só neste computador: o navegador deixa de desenhar as mensagens fora da tela, o que deixa cada atualização da tela mais barata. Desligue se algum card do chat aparecer cortado ou a rolagem pular."
+      }
+    },
+    "warnings": {
+      "oldModule": "Chat Pruner: o Depruner também está ativo. Desative o Depruner, senão os dois módulos vão apagar mensagens ao mesmo tempo."
+    }
+  }
+}

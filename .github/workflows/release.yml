@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - name: Check the manifest version matches the tag
+        run: |
+          v=$(node -p "require('./module.json').version")
+          [ "v$v" = "$GITHUB_REF_NAME" ] || { echo "module.json version $v does not match tag $GITHUB_REF_NAME"; exit 1; }
+      - run: zip -r module.zip module.json README.md scripts languages
+      - run: gh release create "$GITHUB_REF_NAME" module.json module.zip --title "$GITHUB_REF_NAME" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
