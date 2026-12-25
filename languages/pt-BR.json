@@ -3,7 +3,7 @@
     "settings": {
       "limit": {
         "name": "Mensagens mantidas",
-        "hint": "O chat é reduzido para este número de mensagens. As mais antigas são apagadas para todos."
+        "hint": "O chat é reduzido para este número de mensagens. As mais antigas são apagadas para todos, permanentemente."
       },
       "batch": {
         "name": "Apagar em lotes de",

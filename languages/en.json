@@ -3,7 +3,7 @@
     "settings": {
       "limit": {
         "name": "Messages to keep",
-        "hint": "The chat log is cut back to this many messages. Older messages are deleted for everyone."
+        "hint": "The chat log is cut back to this many messages. Older messages are permanently deleted for everyone."
       },
       "batch": {
         "name": "Prune in batches of",

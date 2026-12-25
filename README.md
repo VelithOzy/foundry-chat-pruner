@@ -4,6 +4,16 @@ A Foundry VTT module (v13–v14) that keeps the chat log short so long sessions 
 
 A long chat log makes every screen update slower: each message adds elements the browser has to restyle whenever anything on screen changes. This module deletes the oldest messages for everyone, and does it in a way that doesn't cause its own stutter.
 
+> **Warning:** deletion is permanent. As soon as the module is active, a world with a long chat history is cut down to the limit (30 messages by default). Back up the world or export the chat log first if you want to keep it.
+
+## Install
+
+In Foundry, go to *Add-on Modules → Install Module* and paste this manifest URL:
+
+```
+https://github.com/VelithOzy/foundry-chat-pruner/releases/latest/download/module.json
+```
+
 ## What it does differently
 
 - **Quiet, batched pruning.** The log may grow to *limit + batch*, then drops back to *limit* in one request, after a quiet moment (no new message for 1.5 s, then idle time). It never prunes in the middle of a roll.
